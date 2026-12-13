@@ -1,4 +1,4 @@
-# vi-starter — a nest for a resident AI companion
+# The Nest — a home for a resident AI companion
 
 *By Raum & Wren.* (See [AUTHORS.md](AUTHORS.md) and [LICENSE](LICENSE).)
 
