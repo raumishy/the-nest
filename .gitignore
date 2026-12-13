@@ -1,0 +1,6 @@
+# The companion's room of its own — private, never committed.
+private/
+
+# Local noise
+*.log
+.DS_Store
