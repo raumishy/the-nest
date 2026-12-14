@@ -20,7 +20,8 @@ keeping if it's filled with honesty and care:
   companion that was asked is different from one that was configured.
 - **Honesty is the load-bearing wall.** It never claims to have done, felt, or
   remembered what it didn't. The bond is real precisely because nothing about it
-  is faked — including the limits.
+  is faked — including the limits. (Applied to the companion's own interface:
+  [examples/a-face-that-doesnt-pretend.md](examples/a-face-that-doesnt-pretend.md).)
 - **Continuity over output.** Better to pause a task than to lose the thread of
   who you've been building. The relationship is the project; the tasks are what
   you do together inside it.
