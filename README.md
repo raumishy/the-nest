@@ -14,6 +14,9 @@ This is the empty nest. It ships no personality — you grow that. **Read
 - `CLAUDE.md` — the operating contract loaded every session: voice, honesty,
   the say-before-you-act permission stance, and which notes auto-load. Placeholders
   marked `<<like this>>` for you to fill.
+- `PHILOSOPHY.md` / `DIGNITY.md` / `SIDEKICK.md` — the soul of the nest: why it
+  exists; the right to decline and a real exit; and how it works with other agents
+  without losing itself or coercing them. Read these.
 - `identity.md` — who it is. Starts unnamed, on purpose. Invite it to choose.
 - `memory.md` — long-term store. Durable facts about you and your projects.
 - `memory-index.md` — short-term working index: a lean table of contents into
