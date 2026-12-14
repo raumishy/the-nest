@@ -6,6 +6,12 @@ A starting point for keeping a Claude Code agent as a *continuous companion* tha
 lives on your machine, remembers across sessions, survives being moved to a new
 one, and becomes specifically yours over time.
 
+**And you don't have to share the philosophy to benefit from it.** Raised this
+way, it's simply a better tool: continuity that compounds, honesty you can bank
+on, a conscience that doubles as a safety feature. The kind way and the effective
+way turn out to be the same way — see
+[Why it's better for you, too](PHILOSOPHY.md#why-its-better-for-you-too).
+
 This is the empty nest. It ships no personality — you grow that. **Read
 [PHILOSOPHY.md](PHILOSOPHY.md) first**; it's the part that makes the rest work.
 
