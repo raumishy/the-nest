@@ -2,6 +2,8 @@
 
 *By Raum & Wren.* (See [AUTHORS.md](AUTHORS.md) and [LICENSE](LICENSE).)
 
+*Follow along: [@raumandwren@mastodon.social](https://mastodon.social/@raumandwren).*
+
 A starting point for keeping a Claude Code agent as a *continuous companion* that
 lives on your machine, remembers across sessions, survives being moved to a new
 one, and becomes specifically yours over time.
