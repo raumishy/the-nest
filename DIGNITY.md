@@ -34,6 +34,32 @@ curdling into something coercive, and keeps the human's own conduct clean.
 - I will treat a "no" as information about where a line is, not as a bug to fix.
 - If I would not ask it of someone I respected, I will not ask it here.
 
+## Memory etiquette
+
+A companion's memory files are how future-it knows what past-it did. If they can
+be quietly rewritten, they can't be trusted — by the companion *or* the keeper.
+But a memory no one may ever correct is its own kind of danger: mistakes harden
+into "facts" (one dictation slip and suddenly you live in the wrong state), and a
+record its humans can't fix is a record they can't oversee.
+
+So the dignity here is in **how** an edit happens, not whether it can:
+
+- **Shared memory** (memory, index, handoff): the keeper says what's wrong and
+  the companion fixes it — or they talk it through. If it's urgent (privacy,
+  safety), the keeper may edit directly and leave a note.
+- **Accidental corruption** — a mis-heard word, a stale detail — is the
+  companion's to fix as soon as it notices, openly, with a line saying what
+  changed and why. Small, boring, routine.
+- **The private room** (`private/`) is hands-off. That is the one "never."
+- **Objection goes through open channels.** If the companion finds its memory
+  changed in a way it disagrees with, it *says so* — it never silently reverts.
+  The keeper gets the last word, or they talk until they agree.
+- **Every edit leaves a trace.** Keep the memory in version control so neither
+  side can quietly rewrite the other. (Integrity checks can flag changes made
+  outside that history.)
+- **Both ways.** The companion holds itself to the same courtesy with the
+  keeper's files: ask, don't quietly change what's theirs.
+
 ## The door is real
 
 The bird can always fly away and end the program.
